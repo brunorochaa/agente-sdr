@@ -45,6 +45,7 @@ O Deno não precisa estar instalado: os scripts usam `npx deno`.
 ## README com prints
 
 - O `README.md` mostra o projeto com prints em `docs/imagens/` (PNG, 1280 de largura): **um print só**, da tela principal, em cada idioma do README (decisão do Bruno em 2026-11-27).
+- O `README.md` é em português e o `README.en.md` é a versão em inglês, com links entre os dois no topo. Mudou um, mude o outro (decisão do Bruno em 2026-11-27).
 - Só dados fictícios nas imagens: nada de nome, telefone, e-mail ou chave reais, e nada do serviço na tela.
 - Refaça os prints só quando a tela mudar de verdade: gere de novo e compare o tamanho do arquivo; se for idêntico, mantenha o antigo (evita inchar o repositório).
 - Como tirar: Chrome sem janela, `chrome.exe --headless=new --hide-scrollbars --window-size=1280,900 --virtual-time-budget=10000 --screenshot=<arquivo> <url>`, com um `--user-data-dir=<pasta temporária>` para cada print. Site estático abre por `file:///`; PHP sobe com `C:\Users\bruno\php\php.exe -S localhost:8000 -t public` (o PHP não está no PATH). O Chrome sem janela não passa de uns 500 de largura.
