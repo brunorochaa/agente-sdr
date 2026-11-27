@@ -6,9 +6,7 @@ An AI-powered pre-sales (SDR) agent for ERP360, a fictional ERP. A web chat talk
 
 **Live demo:** https://brunorochaa-agente-sdr.vercel.app
 
-| Desktop                                                          | Mobile                                                 |
-| ---------------------------------------------------------------- | ------------------------------------------------------ |
-| ![Landing page with the chat button](docs/imagens/pagina-en.png) | ![Landing page on mobile](docs/imagens/celular-en.png) |
+![Landing page with the chat button](docs/imagens/pagina-en.png)
 
 > **Full documentation:** the [system map](docs/MAPA_DO_SISTEMA.md) (in Portuguese) explains where every piece lives, how the agent works and **what to do when something changes** (copy, prompt, database, AI provider, deploy).
 
@@ -150,9 +148,7 @@ Agente de pré-vendas (SDR) com IA para o ERP360, um ERP fictício. Um webchat c
 
 **Demonstração no ar:** https://brunorochaa-agente-sdr.vercel.app
 
-| Computador                                                        | Celular                                                   |
-| ----------------------------------------------------------------- | --------------------------------------------------------- |
-| ![Página inicial com o botão do chat](docs/imagens/pagina-pt.png) | ![Página inicial no celular](docs/imagens/celular-pt.png) |
+![Página inicial com o botão do chat](docs/imagens/pagina-pt.png)
 
 > **Documentação completa:** o [mapa do sistema](docs/MAPA_DO_SISTEMA.md) explica onde fica cada peça, como o agente funciona e **o que fazer quando algo muda** (texto, prompt, banco, provedor de IA, deploy).
 

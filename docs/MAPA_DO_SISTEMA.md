@@ -173,7 +173,7 @@ O CI repete `npm test` e `npm run check`. Convenções: 2 espaços, aspas duplas
 
 ### Mudei a marca (logo/ícone)
 
-`components/Logo.tsx` e `public/favicon.svg` devem ficar iguais. O `favicon.ico` e o `icon-256.png` vêm do ícone original do Bruno (`D:\Bruno\BrunoCentralProjetos\Resources\icone.ico`). O nome do produto continua "ERP360", sem o "B)" no texto.
+`components/Logo.tsx` e `public/favicon.svg` devem ficar iguais. O `favicon.ico` e o `icon-256.png` vêm do ícone original do Bruno (`D:\Bruno\BrunoHub\Resources\icone.ico`). O nome do produto continua "ERP360", sem o "B)" no texto.
 
 ### Quero adicionar um idioma novo
 
